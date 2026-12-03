@@ -645,6 +645,12 @@
               "repo": "SeldonIO/alibi-detect"
             },
             {
+              "name": "HOL Guard",
+              "url": "https://github.com/hashgraph-online/hol-guard",
+              "description": "Open-source antivirus and firewall for AI agents.",
+              "repo": "hashgraph-online/hol-guard"
+            },
+            {
               "name": "Guardrails AI",
               "url": "https://github.com/guardrails-ai/guardrails",
               "description": "Adding guardrails to large language models.",
