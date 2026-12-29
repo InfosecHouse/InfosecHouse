@@ -411,6 +411,12 @@
               "url": "https://github.com/morluto/rea",
               "description": "Local CLI/MCP tools for agent-assisted reverse engineering of binaries and apps.",
               "repo": "morluto/rea"
+            },
+            {
+              "name": "Rootscan",
+              "url": "https://rootscan.ai/mcp/",
+              "description": "Remote MCP server that runs a free, passive security check on a public website and returns a grade, prioritized findings and suggested fixes.",
+              "repo": "saahilgoel/rootscan-mcp"
             }
           ]
         },
