@@ -30,6 +30,11 @@
               "description": "An intentionally-vulnerable Kubernetes cluster, intended to help people self-train on attacking and defending Kubernetes clusters."
             },
             {
+              "name": "Codelivly",
+              "url": "https://codelivly.com/learning-paths",
+              "description": "Cybersecurity learning paths with guided labs and CTF challenges for beginners, free to learn with an account."
+            },
+            {
               "name": "CoursesOnline",
               "url": "https://www.coursesonline.co.uk/courses/cyber-security/",
               "description": "Online learning course database with a number of training courses covering aspects of cyber security."
