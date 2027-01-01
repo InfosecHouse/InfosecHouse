@@ -30,6 +30,12 @@
               "description": "DOM security learning platform."
             },
             {
+              "name": "Greenjack",
+              "url": "https://greenjack.onrender.com/",
+              "description": "Browser game where you hack a fictional city's traffic lights through common web vulnerabilities, then drive a car through on green.",
+              "repo": "vgartg/greenjack"
+            },
+            {
               "name": "Hack The Box",
               "url": "https://www.hackthebox.eu/",
               "description": "Massive online cyber security training platform, allowing individuals, companies, universities and all kinds of organizations around the world to level up their hacking skills."
